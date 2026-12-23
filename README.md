@@ -188,6 +188,7 @@ At Lit's core is a boilerplate-killing component base class that provides reacti
 - [PatternFly Elements](https://github.com/patternfly/patternfly-elements) - Lightweight web components based on the PatternFly design system.
 - [Playground Elements](https://github.com/PolymerLabs/playground-elements) - Serverless code experiences with web components.
 - [Stripe Elements](https://github.com/bennypowers/stripe-elements) - Custom Element Wrapper for Stripe.js v3 Elements.
+- [Telperion Elements](https://github.com/telperiontech/telperion/tree/main/libs/elements) - Form controls, dialogs, popovers, drag and drop, a client-side router, icons and highlighted code, each with its own import.
 - [Titanium Elements](https://github.com/LeavittSoftware/titanium-elements) - Collection of lightweight web components used by Leavitt Group Enterprises.
 - [TrendChart Elements](https://github.com/WebLogin/trendchart-elements) - Components to generate simple charts representing trends.
 - [Umbraco UI Components](https://github.com/umbraco/Umbraco.UI) - Collection of user interface web components for Umbraco CMS.
